@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Andrey Silva Lima 👋
 
-<!--
-**andreysilvalima/andreysilvalima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Formado em **Análise e Desenvolvimento de Sistemas** (Universidade São Judas Tadeu, 2026) e **auxiliar de laboratório** na G2G Internet, onde configuro e restauro câmeras, roteadores e ONTs.
 
-Here are some ideas to get you started:
+Estou em busca de oportunidade em **suporte/infraestrutura de TI** ou **desenvolvimento de software júnior**, em Cotia e região, São Paulo (híbrido/presencial) ou remoto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeto
+
+- **[LabTrack](https://github.com/andreysilvalima/Labtrack)** — aplicação web em HTML, CSS e JavaScript puro para controlar equipamentos de laboratório (câmeras, roteadores e ONTs): cadastro, busca, filtro por status, resumo e exportação em CSV. A ideia veio da minha rotina real de laboratório.
+
+## Tecnologias
+
+Python · JavaScript · Node.js · React · C# · HTML/CSS · noções de bancos de dados e redes internas
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/andrey-lima-53b806298
+- E-mail: andreyslima2005@gmail.com
+
+Inglês intermediário (B1).
